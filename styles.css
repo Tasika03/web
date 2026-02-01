@@ -1,0 +1,17 @@
+/* Custom styling for the product gallery [cite: 122-124] */
+.product-gallery {
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Optional: Ensure the sidebar fills the vertical height */
+.min-vh-100 {
+    min-height: 100vh;
+}
+
+/* Styling for product images within the gallery */
+.product-gallery img {
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+}
