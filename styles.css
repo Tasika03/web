@@ -15,3 +15,20 @@
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     margin-bottom: 10px;
 }
+
+/* Ensures the footer stays at the bottom of the screen */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Optional: Add a hover effect to footer links */
+.text-white-hover:hover {
+    color: white !important;
+    transition: 0.3s;
+}
